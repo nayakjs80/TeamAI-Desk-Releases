@@ -13,6 +13,8 @@ An AI workspace to use together with your coworkers. Use Claude and Codex from o
 | `TeamAI-Desk_<version>_UserGuide_KO.pdf` | User guide (Korean) |
 | `SHA256SUMS.txt` | Checksums for verifying the files |
 
+GitHub adds the "Source code" files automatically. They contain only the text of these pages, not the program or its source code, so you don't need them.
+
 ## Get started
 
 1. Unzip the file into any folder.
