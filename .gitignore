@@ -1,4 +1,4 @@
-# 배포 파일은 Releases 에만 올립니다
+# Program files are published only in Releases
 *.exe
 *.zip
 *.pdf
