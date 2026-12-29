@@ -1,0 +1,4 @@
+# 배포 파일은 Releases 에만 올립니다
+*.exe
+*.zip
+*.pdf
