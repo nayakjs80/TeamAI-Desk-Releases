@@ -4,7 +4,7 @@ An AI workspace to use together with your coworkers. Use Claude and Codex from o
 
 ## Download
 
-**[Download the installer: TeamAI-Desk_1.1.1_Setup.exe](../../releases/download/v1.1.1/TeamAI-Desk_1.1.1_Setup.exe)** (Windows 10 / 11, 64-bit)
+**[Download the installer: TeamAI-Desk_1.1.2_Setup.exe](../../releases/download/v1.1.2/TeamAI-Desk_1.1.2_Setup.exe)** (Windows 10 / 11, 64-bit)
 
 [User guides and all versions](../../releases) · [Changes](CHANGELOG.md)
 

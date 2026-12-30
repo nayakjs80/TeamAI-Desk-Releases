@@ -1,5 +1,11 @@
 # Changes
 
+## 1.1.2 (2026-12-30)
+
+- **New icon.** Two people sharing an AI speech bubble. The program, its windows, the installer and the user guides all use it.
+- **Two example skill packs included.** *Anthropic skills* (Word, Excel, PowerPoint, PDF and more) and *Superpowers* (planning, debugging, code review) are in the list from the start. They are off by default: check one on the new conversation screen to use it. Their contents are downloaded from GitHub when you first start the program. If you delete an example, it won't come back.
+- Fixed: skill packs downloaded automatically while the [Manage skill packs] window was open didn't appear in it right away.
+
 ## 1.1.1 (2026-12-30)
 
 - **Shared conversations continue after a restart.** You can close and reopen the program without inviting your friends again. Friends who are online reconnect right away, and anything said or suggested while you were away arrives when you start the program. To stop sharing, click [End].
