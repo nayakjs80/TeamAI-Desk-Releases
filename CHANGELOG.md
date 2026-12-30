@@ -1,5 +1,16 @@
 # Changes
 
+## 1.1.1 (2026-12-30)
+
+- **Shared conversations continue after a restart.** You can close and reopen the program without inviting your friends again. Friends who are online reconnect right away, and anything said or suggested while you were away arrives when you start the program. To stop sharing, click [End].
+- **All / Just me / Friends.** Show only the conversations you had alone, or only those with friends. In [All], conversations with friends have a blue background.
+- **[Friends] button at the top.** Your friend list now opens from this button instead of taking up space below the conversation list.
+- Fixed: two PCs could fail to find each other after both restarted the program.
+- Fixed: the current conversation could lose its highlight in the list.
+- The user guides are updated for the new screens.
+
+Your friends should update too: a shared conversation continues after a restart only if the host has this version.
+
 ## 1.1.0 (2026-12-29)
 
 - The program is now called **TeamAI Desk** (previously Claude CLI Launcher, `ClaudeCli.App.exe`).
