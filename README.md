@@ -4,11 +4,13 @@ An AI workspace to use together with your coworkers. Use Claude and Codex from o
 
 ## Download
 
-**[Download the latest version](../../releases/latest)** · [All versions](../../releases) · [Changes](CHANGELOG.md)
+**[Download the installer: TeamAI-Desk_1.1.0_Setup.exe](../../releases/download/v1.1.0/TeamAI-Desk_1.1.0_Setup.exe)** (Windows 10 / 11, 64-bit)
+
+[User guides and all versions](../../releases) · [Changes](CHANGELOG.md)
 
 | File | Contents |
 |---|---|
-| `TeamAI-Desk_<version>.zip` | The program and user guides. This is the only file you need. |
+| `TeamAI-Desk_<version>_Setup.exe` | The installer. It includes the program and user guides, so it is the only file you need. |
 | `TeamAI-Desk_<version>_UserGuide_EN.pdf` | User guide (English) |
 | `TeamAI-Desk_<version>_UserGuide_KO.pdf` | User guide (Korean) |
 | `SHA256SUMS.txt` | Checksums for verifying the files |
@@ -17,9 +19,9 @@ GitHub adds the "Source code" files automatically. They contain only the text of
 
 ## Get started
 
-1. Unzip the file into any folder.
-2. Run `TeamAIDesk.exe`. There is no installer.
-3. If "Windows protected your PC" appears, click [More info] → [Run anyway]. It can appear the first time because the program isn't signed.
+1. Run `TeamAI-Desk_<version>_Setup.exe`. It installs for your account only, so administrator rights aren't needed.
+2. If "Windows protected your PC" appears, click [More info] → [Run anyway]. It can appear because the program isn't signed.
+3. Follow the steps and click [Finish]. From then on, open **TeamAI Desk** from the Start menu.
 4. The program opens in Korean. To switch, click [설정] at the top right, scroll to the bottom and choose **English**.
 5. Install Claude or Codex as the screen suggests, and sign in **with your own account**.
 
@@ -27,7 +29,13 @@ You need Windows 10 / 11 (64-bit), an internet connection, and a Claude or ChatG
 
 ## Update
 
-Close the program and replace the files with the new ones. Conversations and settings are kept. The current version is at the bottom of [Settings].
+Close the program and run the new installer. It installs over the old version, and conversations and settings are kept. The current version is at the bottom of [Settings].
+
+If you used the earlier zip version, just run the installer. You can then delete the old unzipped folder.
+
+## Remove
+
+Close the program, then uninstall **TeamAI Desk** in Windows Settings → Apps → Installed apps. Conversations and settings stay in `%APPDATA%\ClaudeCli`.
 
 ---
 
