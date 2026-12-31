@@ -1,5 +1,10 @@
 # Changes
 
+## 1.1.3 (2026-12-31)
+
+- **Terms of use in the installer.** Setup now shows a short notice, and you need to accept it to continue: the program is provided "as is", you use it at your own risk, and you should back up important files. It is in the user guides too.
+- The program works the same as in 1.1.2.
+
 ## 1.1.2 (2026-12-30)
 
 - **New icon.** Two people sharing an AI speech bubble. The program, its windows, the installer and the user guides all use it.

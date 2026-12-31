@@ -41,7 +41,7 @@ AI can make mistakes, and it can change files in the folder you choose. Back up 
 
 ## Download
 
-**[Download the installer: TeamAI-Desk_1.1.2_Setup.exe](../../releases/download/v1.1.2/TeamAI-Desk_1.1.2_Setup.exe)** (Windows 10 / 11, 64-bit)
+**[Download the installer: TeamAI-Desk_1.1.3_Setup.exe](../../releases/download/v1.1.3/TeamAI-Desk_1.1.3_Setup.exe)** (Windows 10 / 11, 64-bit)
 
 [User guides and all versions](../../releases) · [Changes](CHANGELOG.md)
 
@@ -58,7 +58,7 @@ GitHub adds the "Source code" files automatically. They contain only the text of
 
 1. Run `TeamAI-Desk_<version>_Setup.exe`. It installs for your account only, so administrator rights aren't needed.
 2. If "Windows protected your PC" appears, click [More info] → [Run anyway]. It can appear because the program isn't signed.
-3. Follow the steps and click [Finish]. From then on, open **TeamAI Desk** from the Start menu.
+3. Read and accept the terms of use, follow the steps and click [Finish]. From then on, open **TeamAI Desk** from the Start menu.
 4. The program opens in Korean. To switch, click [설정] at the top right, scroll to the bottom and choose **English**.
 5. Install Claude or Codex as the screen suggests, and sign in **with your own account**.
 
