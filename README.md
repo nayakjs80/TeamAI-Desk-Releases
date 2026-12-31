@@ -33,6 +33,12 @@ There is more in the user guide: an Android phone screen, multi-step templates, 
 - **TeamAI Desk stores conversations only on your PC.** Friends receive only what you share or invite them to, and it is encrypted so that only the receiving PC can open it. Sign-in information is never sent.
 - **Friends connect directly on the same network or VPN.** Elsewhere, choose a shared folder that both of you can open, such as Google Drive.
 
+## Use at your own risk
+
+TeamAI Desk is provided "as is", without warranty of any kind. To the extent permitted by law, the developer is not liable for any damage or loss from using it, including lost or changed files, problems on remote PCs, and AI usage costs.
+
+AI can make mistakes, and it can change files in the folder you choose. Back up important files and check the results before you rely on them.
+
 ## Download
 
 **[Download the installer: TeamAI-Desk_1.1.2_Setup.exe](../../releases/download/v1.1.2/TeamAI-Desk_1.1.2_Setup.exe)** (Windows 10 / 11, 64-bit)
